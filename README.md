@@ -1,2 +1,14 @@
-# Ibb-VR-Explorer
-VR app for PICO headsets built with Unity - Explore the city of Ibb in Yemen in virtual reality
+
+# Ibb VR Explorer 🥽
+Explore Ibb, Yemen in Virtual Reality.
+
+## Places
+- Jibla
+- Old City of Ibb
+- Mashwara Park
+
+## Built With
+Unity, C#, PICO SDK
+
+## By
+Tawfik Qeran
