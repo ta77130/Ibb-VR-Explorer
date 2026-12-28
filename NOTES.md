@@ -1,0 +1,1 @@
+Update: improved project description.
